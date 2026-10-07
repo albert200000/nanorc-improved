@@ -1,0 +1,30 @@
+set linenumbers
+set autoindent
+set trimblanks
+set mouse
+set historylog
+set tabsize 4
+set tabstospaces
+set nohelp
+set minibar
+set numbercolor grey
+set zap
+set smarthome
+set newbuffer
+set colonparsing
+include "/usr/share/nanorc/*.nanorc"
+
+extendsyntax Lisp comment ";"
+extendsyntax Lisp color gray "(^|[[:space:]]);.*"
+
+bind ^q exit all
+bind ^x cut all
+bind ^v paste all
+bind ^c copy all
+bind ^z undo all
+bind ^y redo  all
+bind ^g gotoline all
+bind ^h replace main
+bind ^/ comment main
+bind ^SPACE complete all
+bind ^q cancel yesno
