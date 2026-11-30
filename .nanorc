@@ -12,6 +12,7 @@ set zap
 set smarthome
 set newbuffer
 set colonparsing
+set afterends
 include "/usr/share/nanorc/*.nanorc"
 
 extendsyntax Lisp comment ";"
