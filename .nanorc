@@ -1,4 +1,5 @@
-set linenumbers
+unset linenumbers
+set constantshow
 set autoindent
 set trimblanks
 set mouse
@@ -7,7 +8,6 @@ set tabsize 4
 set tabstospaces
 set nohelp
 set minibar
-set numbercolor grey
 set zap
 set smarthome
 set newbuffer

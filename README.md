@@ -6,7 +6,8 @@ A personal [nano](https://www.nano-editor.org/) configuration (`.nanorc`) with q
 
 | Setting | Description |
 |---|---|
-| `linenumbers` | Show line numbers in the left margin. |
+| `unset linenumbers` | Disable line numbers in the left margin. |
+| `constantshow` | Display line, column number at bottom. |
 | `autoindent` | Automatically indent a new line to match the previous line. |
 | `trimblanks` | Remove trailing whitespace from lines. |
 | `mouse` | Enable mouse support (click to place cursor, select text, etc.). |
@@ -15,11 +16,12 @@ A personal [nano](https://www.nano-editor.org/) configuration (`.nanorc`) with q
 | `tabstospaces` | Insert spaces instead of tab characters. |
 | `nohelp` | Hide the keybinding help bar at the bottom of the screen. |
 | `minibar` | Show a minimal status bar (file name, line/col, etc.). |
-| `numbercolor grey` | Render line numbers in grey. |
 | `zap` | Delete the character under the cursor instead of inserting a newline. |
 | `smarthome` | Pressing Home first jumps to the first non-whitespace character, then to column 1. |
 | `newbuffer` | Start with a new empty buffer instead of the last edited file. |
 | `colonparsing` | Enable `:` command parsing (e.g. `:w`, `:q`, `:s/old/new/`). |
+
+> Note: `numbercolor grey` was removed along with `linenumbers`; with numbers unset, rendering them is unnecessary.
 
 ## Keybindings
 
