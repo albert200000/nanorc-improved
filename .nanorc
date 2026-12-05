@@ -30,3 +30,5 @@ bind ^h replace main
 bind ^/ comment main
 bind ^SPACE complete all
 bind ^q cancel yesno
+bind M-, scrollleft all
+bind M-. scrollright all
