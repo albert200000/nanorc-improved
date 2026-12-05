@@ -13,6 +13,7 @@ set smarthome
 set newbuffer
 set colonparsing
 set afterends
+set positionlog
 include "/usr/share/nanorc/*.nanorc"
 
 extendsyntax Lisp comment ";"

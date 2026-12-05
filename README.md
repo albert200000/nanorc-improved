@@ -12,6 +12,7 @@ A personal [nano](https://www.nano-editor.org/) configuration (`.nanorc`) with q
 | `trimblanks` | Remove trailing whitespace from lines. |
 | `mouse` | Enable mouse support (click to place cursor, select text, etc.). |
 | `historylog` | Save and restore command history between sessions. |
+| `positionlog` | Remember cursor line position between sessions. |
 | `tabsize 4` | Display tabs as 4 spaces wide. |
 | `tabstospaces` | Insert spaces instead of tab characters. |
 | `nohelp` | Hide the keybinding help bar at the bottom of the screen. |
