@@ -26,9 +26,9 @@ bind ^c copy all
 bind ^z undo all
 bind ^y redo  all
 bind ^g gotoline all
-bind ^h replace main
-bind ^/ comment main
+bind ^h replace all
+bind ^/ comment all
 bind ^SPACE complete all
+bind M-Left scrollleft all
+bind M-Right scrollright all
 bind ^q cancel yesno
-bind M-, scrollleft all
-bind M-. scrollright all

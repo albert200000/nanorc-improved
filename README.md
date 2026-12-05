@@ -35,12 +35,12 @@ A personal [nano](https://www.nano-editor.org/) configuration (`.nanorc`) with q
 | `^z` | Undo | all |
 | `^y` | Redo | all |
 | `^g` | Go to line | all |
-| `^h` | Replace (search & replace) | main |
-| `^/` | Toggle comment | main |
+| `^h` | Replace (search & replace) | all |
+| `^/` | Toggle comment | all |
 | `^SPACE` | Auto-complete | all |
 | `^q` | Cancel yes/no prompt | yesno |
-| `M-,` | Scroll left margin | all |
-| `M-.` | Scroll right margin | all |
+| `M-Left` | Scroll left margin | all |
+| `M-Right` | Scroll right margin | all |
 
 > Note: `^q` is bound to both *exit all* (global) and *cancel yes/no prompt* (yesno scope). The yesno binding takes precedence when a confirmation prompt is active.
 
